@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agustín Larre Borges | Software Developer</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./styles/resume.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                <span>AGUSTIN LARRE BORGES</span>
+                <i class="fas fa-laptop-code" style="font-size:1.7rem;color:var(--primary-color);"></i>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience">Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#education">Education</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container text-center">
+            <div>
+                <img src="./assets/personal-picture.png" alt="Profile" class="profile-img rounded-circle mb-4" width="200">
+            </div>
+            <div class="position-absolute top-0 start-0 w-100 h-100 rounded-circle" 
+                 style="background: radial-gradient(circle, rgba(77,166,255,0.3) 0%, rgba(77,166,255,0) 35%); z-index: 1;">
+            </div>
+            <div class="typewriter">
+                <h1 id="typewriter-title" class="display-4 fw-bold mb-3">Agustín Larre Borges</h1>
+            </div>
+            <h2 class="mb-4">Software Developer</h2>
+            <p class="lead mx-auto" style="max-width: 600px;">
+                Passionate full-stack developer with 3+ years of experience building web applications. 
+                Specialized in JavaScript frameworks and cloud technologies.
+            </p>
+            <script>
+            const title = document.getElementById('typewriter-title');
+            function restartTypewriter() {
+                title.style.animation = 'none';
+                void title.offsetWidth;
+                title.style.animation = 'typing 3.5s steps(40, end), blink-caret .75s';
+            }
+            setInterval(restartTypewriter, 6500);
+            </script>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+        <!-- Efecto de estrellas espacio -->
+        <div id="starfield-container" style="position:relative; width:100%; min-height:100vh; z-index:0;">
+            <canvas id="starfield" style="position:absolute; top:0; left:0; width:100%; height:100%; pointer-events:none; z-index:0;"></canvas>
+            <div class="container" style="position:relative; z-index:1;">
+        <!-- About Section -->
+    <section id="about" class="mb-5">
+            <h2 class="section-title">About Me</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <p>
+                        I'm a software developer with expertise in modern web technologies. 
+                        I enjoy solving complex problems and building efficient, scalable applications.
+                    </p>
+                    <p>
+                        My approach combines technical skills with an understanding of user needs 
+                        to deliver products that are both powerful and intuitive.
+                    </p>
+                    <p>Thank you for reviewing my profile. I'm motivated to deliver value through my expertise and partner with skilled professionals to create impactful solutions.</p>
+                    <p>Best regards.</p>
+                </div>
+                <div class="col-md-6">
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-calendar-alt me-2"></i> <strong>Age:</strong> 27</li>
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i> <strong>Location:</strong> Montevideo, Uruguay</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2"></i> <strong>Email:</strong> agustinlarre@gmail.com</li>
+                        <li class="mb-2"><i class="fas fa-phone me-2"></i> <strong>Phone:</strong> +598 91 432 209</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="mb-5">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="row">
+                
+                <!-- Frontend -->
+                <div class="col-md-6 mb-4">
+                    <h5 class="mb-3"><i class="fas fa-code me-2"></i> Frontend</h5>
+                    <div class="d-flex flex-wrap">
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="HTML5">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+                        </div>
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="CSS3">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+                        </div>
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="JavaScript">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+                        </div>
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="React">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+                        </div>
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="Angular">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" alt="Angular">
+                        </div>
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="Bootstrap">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Databases -->
+                <div class="col-md-6 mb-4">
+                    <h5 class="mb-3"><i class="fas fa-database me-2"></i> Databases</h5>
+                    <div class="d-flex flex-wrap">
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="MongoDB">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB">
+                        </div>
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="PostgreSQL">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL">
+                        </div>
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="MySQL">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+                        </div>
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="SQL Server">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server">
+                        </div>
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="Firebase">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Backend -->
+                <div class="col-md-6 mb-4">
+                    <h5 class="mb-3"><i class="fas fa-server me-2"></i> Backend</h5>
+                    <div class="d-flex flex-wrap">
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="Node.js">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+                        </div>
+                        <div class="tech-logo" data-bs-toggle="tooltip" title=".NET">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" alt=".NET">
+                        </div>
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="Python">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                        </div>
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="Java">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+                        </div>
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="C#">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- DevOps & Tools -->
+                <div class="col-md-6 mb-4">
+                    <h5 class="mb-3"><i class="fas fa-cogs me-2"></i> DevOps & Tools</h5>
+                    <div class="d-flex flex-wrap">
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="Docker">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker">
+                        </div>
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="AWS">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" alt="AWS">
+                        </div>
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="Git">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+                        </div>
+                        <div class="tech-logo" data-bs-toggle="tooltip" title="Jenkins">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" alt="Jenkins">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="mb-5">
+            <h2 class="section-title">Work Experience</h2>
+            
+            <div class="mb-2 experience-item">
+                <div class="d-flex justify-content-between">
+                    <h4>Frontend Developer</h4>
+                    <span class="experience-date">2023 - Present</span>
+                </div>
+                <h5>Expand Omnichannel, Montevideo, Uruguay</h5>
+                <ul>
+                    <li>Developing reusable components while ensuring code maintainability and scalability</li>
+                    <li>Implementing UI improvements and performance optimizations</li>
+                    <li>Expert handling of reactive programming patterns and API communications</li>
+                </ul>
+            </div>
+            
+            <div class="mb-2 experience-item">
+                <div class="d-flex justify-content-between">
+                    <h4>Full stack Developer</h4>
+                    <span class="experience-date">2023</span>
+                </div>
+                <h5>Fibase, Montevideo, Uruguay</h5>
+                <ul>
+                    <li>End-to-end application development from frontend UI to backend services</li>
+                    <li>Designing and implementing RESTful APIs and database architectures</li>
+                    <li>Building responsive interfaces while optimizing server-side performance</li>
+                    <li>Integrating systems across the full technology stack</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="mb-5">
+            <h2 class="section-title">Education</h2>
+            
+            <div class="mb-2 education-item">
+                <div class="d-flex justify-content-between">
+                    <h4>TI Analyst</h4>
+                    <span class="education-date">2022 - 2024</span>
+                </div>
+                <h5>Universidad ORT Uruguay</h5>
+                <p>Comprehensive training in systems analysis, software development, and IT infrastructure</p>
+            </div>
+            
+            <div class="mb-2 education-item">
+                <div class="d-flex justify-content-between">
+                    <h4>Bachelor of Computer Science</h4>
+                    <span class="education-date">2025 - Present</span>
+                </div>
+                <h5>Universidad ORT Uruguay</h5>
+                <p>Emphasis on problem-solving methodologies and IT project management</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="mb-5">
+            <h2 class="section-title">Connect with me</h2>
+            <div class="social-links mt-3">
+                <a href="https://www.linkedin.com/in/agust%C3%ADn-larre-borges-276030227/" class="text-decoration-none me-3"><i class="fab fa-linkedin fa-2x"></i></a>
+                <a href="https://github.com/agustinlarre" class="text-decoration-none me-3"><i class="fab fa-github fa-2x"></i></a>
+            </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+<script>
+// Starfield effect
+const canvas = document.getElementById('starfield');
+if (canvas) {
+    function resizeCanvas() {
+        canvas.width = canvas.offsetWidth;
+        canvas.height = canvas.offsetHeight;
+    }
+    resizeCanvas();
+    window.addEventListener('resize', resizeCanvas);
+
+    const ctx = canvas.getContext('2d');
+    const numStars = Math.floor(window.innerWidth * 0.5);
+    let stars = [];
+    for (let i = 0; i < numStars; i++) {
+        stars.push({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height,
+            r: Math.random() * 1.2 + 0.3,
+            speed: Math.random() * 0.2 + 0.05
+        });
+    }
+    function drawStars() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (let star of stars) {
+            ctx.beginPath();
+            ctx.arc(star.x, star.y, star.r, 0, 2 * Math.PI);
+            ctx.fillStyle = 'white';
+            ctx.globalAlpha = Math.random() * 0.5 + 0.5;
+            ctx.fill();
+            ctx.globalAlpha = 1;
+            star.y += star.speed;
+            if (star.y > canvas.height) {
+                star.y = 0;
+                star.x = Math.random() * canvas.width;
+            }
+        }
+        requestAnimationFrame(drawStars);
+    }
+    drawStars();
+}
+</script>
+</html>

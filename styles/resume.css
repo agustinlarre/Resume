@@ -1,0 +1,146 @@
+:root {
+    --primary-color: #4da6ff;  /* Brighter blue for contrast */
+    --dark-color: #121212;     /* Dark background */
+    --darker-color: #0a0a0a;   /* Even darker elements */
+    --text-color: #e0e0e0;     /* Light text */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-color);
+    background-color: var(--dark-color);
+    background: linear-gradient(-45deg, #0a0a0a, #121212, #1a2a3a, #0d1b2a);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.navbar {
+    background-color: var(--darker-color);
+    border-bottom: 1px solid #333;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: var(--primary-color) !important;
+}
+
+.nav-link {
+    color: #aaa !important;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+.hero {
+    background: linear-gradient(135deg, var(--darker-color) 0%, #1a2a3a 100%);
+    padding: 5rem 0;
+    margin-bottom: 3rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.typewriter {
+    display: inline-block;
+    justify-content: center;
+}
+
+.typewriter h1 {
+    overflow: hidden; 
+    border-right: .15em solid rgb(255, 255, 255);
+    white-space: nowrap;
+    margin-left: 0;
+    margin-right: 0;
+    display: inline-block;
+    letter-spacing: .15em;
+    animation: 
+        typing 3.5s steps(40, end),
+        blink-caret .75s;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: rgb(255, 255, 255); }
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 3px solid var(--primary-color);
+    box-shadow: 0 0 20px rgba(77, 166, 255, 0.3);
+    position: relative;
+    z-index: 2;
+}
+
+.section-title {
+    color: var(--primary-color);
+    position: relative;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.tech-logo {
+    width: 50px;
+    height: 50px;
+    margin: 10px;
+    padding: 10px;
+    background-color: #252525;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    border: 1px solid #333;
+}
+
+.tech-logo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(77, 166, 255, 0.3);
+    background-color: #2a2a2a;
+    border-color: var(--primary-color);
+}
+
+.tech-logo img {
+    width: 100%;
+    height: auto;
+    filter: grayscale(20%);
+    transition: filter 0.3s;
+}
+
+.tech-logo:hover img {
+    filter: grayscale(0%);
+}
+
+.experience-item, .education-item {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 3px solid var(--primary-color);
+}
+
+footer {
+    background-color: var(--darker-color);
+    border-top: 1px solid #333;
+}
+
+@media (max-width: 600px) {
+    h1, .typewriter h1, .display-4 {
+        font-size: 2rem !important;
+        letter-spacing: 0.05em;
+        margin-bottom: 1.2rem !important;
+        text-align: center;
+    }
+}
